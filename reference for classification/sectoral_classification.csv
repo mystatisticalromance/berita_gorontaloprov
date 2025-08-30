@@ -1,0 +1,56 @@
+﻿sectoral_classification,keywords
+A.1.a. Pertanian Tanaman Pangan ,"padi,jagung"
+A.1.b. Pertanian Tanaman Hortikultura Semusim,"bawang merah,bawang putih,tomat,semangka,melon"
+A.1.c. Perkebunan Semusim,tebu
+A.1.d. Pertanian Tanaman Hortikultura Tahunan dan Lainnya,"cabai merah,cabe merah,cabai besar,cabe besar,cabai keriting,cabe keriting,cabai rawit,cabe rawit,cabe,cabai,rica,durian,jeruk,mangga,pisang"
+A.1.e. Perkebunan Tahunan,"karet,kelapa sawit,kelapa,kopi,cengkeh,kakao"
+A.1.f. Peternakan ,"sapi potong,kerbau,kambing,ayam kampung,ayam pedaging,ayam broiler,ayam petelur,telur ayam"
+A.1.g. Jasa Pertanian dan Perburuan  ,"bajak sawah,panjat kelapa"
+A.2. Kehutanan dan Penebangan Kayu,"burung walet,penebangan kayu,penebangan hutan,pembalakan liar"
+A.3. Perikanan ,"ikan cakalang,pelelangan ikan,tambak ikan,tambak udang,rumput laut"
+"B.1. Pertambangan Minyak, Gas dan Panas Bumi",pertambangan minyak
+B.2. Pertambangan Batubara dan Lignit,pertambangan batubara
+B.3. Pertambangan Bijih Logam,"tambang emas,pertambangan emas,penambang emas,tambang rakyat,tambang liar,perusahaan pertambangan,perusahaan tambang,penambang liar"
+B.4. Pertambangan dan Penggalian Lainnya,"galian c,galian pasir,galian kerikil,batu kapur,batu pondasi,batu fondasi,batu andesit"
+C.1.a. Industri Batu Bara,industri batubara
+C.1.b. Industri Pengilangan Migas,industri migas
+C.2. Industri Makanan dan Minuman ,gilingan padi
+C.3. Pengolahan Tembakau,pengolahan tembakau
+C.4. Industri Tekstil dan Pakaian Jadi,industri tekstil
+"C.5. Industri Kulit, Barang dari Kulit dan Alas Kaki ",industri kulit
+"C.6. Industri Kayu, Barang dari Kayu dan Gabus dan Barang Anyaman dari Bambu, Rotan dan Sejenisnya ","industri kayu,wood pellet,penggergajian kayu"
+"C.7. Industri Kertas dan Barang dari Kertas, Percetakan dan Reproduksi Media Rekaman ",industri kertas
+"C.8. Industri Kimia, Farmasi dan Obat Tradisional",industri kimia
+"C.9. Industri Karet, Barang dari Karet dan Plastik",industri karet
+C.10. Industri Barang Galian bukan Logam,"batu bata,batako"
+C.11. Industri Logam Dasar ,industri logam
+"C.12. Industri Barang dari Logam, Komputer, Barang Elektronik, Optik dan Peralatan Listrik",industri barang dari logam
+C.13. Industri Mesin dan Perlengkapan YTDL,industri mesin
+C.14. Industri Alat Angkutan,"kepala bentor,perahu"
+C.15. Industri Furnitur,"industri furnitur,meubel,mebel,meubelair,mebeler,kusen"
+"C.16. Industri pengolahan lainnya, jasa reparasi dan pemasangan mesin dan peralatan",industri lainnya
+D.1. Ketenagalistrikan ,"pln,tarif listrik,sambungan listrik"
+D.2. Pengadaan Gas dan Produksi Es,"es kristal,es batu"
+"E. Pengadaan Air, Pengelolaan Sampah, Limbah dan Daur Ulang","daur ulang,pengangkutan sampah"
+F. Konstruksi,"proyek pembangunan,pekerjaan jalan,pekerjaan konstruksi,dinas pu"
+"G.1. Perdagangan Mobil, Sepeda Motor dan Reparasinya","showroom,penjualan mobil,penjualan motor"
+"G.2. Perdagangan Besar dan Eceran, Bukan Mobil dan Sepeda Motor","pasar rakyat,kaki lima"
+H.1. Angkutan Rel ,angkutan rel
+H.2. Angkutan Darat,"ojek online,bentor online,taksi gelap,ojek bentor,tarif bentor"
+H.3. Angkutan Laut ,"pelabuhan,kapal laut"
+H.4. Angkutan Sungai Danau dan Penyeberangan,"asdp,ferry,fery,feri,kapal feri,kapal ferry,kapal feri"
+H.5. Angkutan Udara,"bandara jalaludin,bandara jalaluddin,penumpang pesawat"
+"H.6. Pergudangan dan Jasa Penunjang Angkutan, Pos dan Kurir","kurir,ekspedisi,gudang,pergudangan,belanja online"
+I.1. Penyediaan Akomodasi ,"hotel,kos kosan"
+I.2. Penyediaan Makan Minum,"restoran,rumah makan,warung makan,kedai makan"
+J. Informasi dan Komunikasi,"telkom,mimoza"
+K.1. Jasa Perantara Keuangan ,"bank,kredit,nasabah"
+K.2. Asuransi dan Dana Pensiun,asuransi jiwa
+K.3. Jasa Keuangan Lainnya,"pegadaian,peminjaman uang"
+K.4. Jasa Penunjang Keuangan,"penukaran uang,valuta asing,pedagang valas"
+L. Real Estate,"real estate,perumahan,ruko"
+MN. Jasa Perusahaan,"travel,umrah,umroh"
+"O. Administrasi Pemerintahan, Pertahanan dan Jaminan Sosial Wajib",administrasi pemerintahan
+P. Jasa Pendidikan,"sekolah negeri,sekolah swasta,tahun ajaran,libur sekolah"
+Q. Jasa Kesehatan dan Kegiatan Sosial,"rumah sakit,puskesmas,klinik"
+RSTU. Jasa lainnya,"destinasi wisata,tempat wisata,wisatawan,wisata"
